@@ -1,6 +1,7 @@
 <!DOCTYPE html> 
 <html>
     <head>
+        <script> document.getElementById("button").onclick = function() { document.getElementById("text").innerHTML = "The Great Pyramids of Giza";}; </script>
         <title>My Experience in Egypt</title>
     </head>
     <body> 
@@ -10,7 +11,7 @@
         </div>
         <br/><br/><br/>
         <div>
-            <p>The Great Pyramids ~ </p>
+            <p id="text">The Great Pyramids ~ </p>
             <img src="image/1.jpg"/>
             <br/><br/>
             <img src="image/2.jpg"/>
@@ -28,7 +29,7 @@
             </ol>
         </div>
         <p><a href="form.html">Fill Out Our Form</a></p>
+
+        <button id="button" type="button" onclick="this.innerHTML='Clicked';">Press</button>
     </body>
-
-
 </html>
